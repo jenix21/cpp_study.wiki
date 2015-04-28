@@ -28,3 +28,28 @@ string str = R"-(test
 
 #### 로컬라이제이션
 
+비영여권 문자를 위해 wchar_t 제공, 리터럴은 L".." 과 같이 사용.
+c++ 표준에서 wchar_t 크기를 정하고 있지 않음 -> 복수 플랫폼 개발시 인지해야함.
+
+=> (c++11) char16_t, char32_t 컴파일러 독립적인 와이드 문자 사용 가능
+
+문자 리터럴 첨자
+```
+u8".." // utf-8 인코딩을 사용하는 char 타입 문자
+u".." // __STD_UTF_16__ 이 선언되어 있으면, UTF-16을 사용하는 char16_t 타입 문자
+U".." // __STD_UTF_32__ 이 선언되어 있으면, UTF-32을 사용하는 char32_t 타입 문자
+L".." // 컴파일러 종속적 인코딩을 사용하는 wchar_t
+
+// 섞어 쓰기 가능
+const char* s1 = u8R"(Raw UTF-8 encode string literal)";
+
+// 코드포인트 사용
+const char* formula = u8"\u03C0 r\00B2"
+```
+
+와이드 문자 버전의 typedef 가 추가되었음.
+```
+typedef basic_string<char16_t> u16string;
+typedef basic_string<char32_t> u32string;
+```
+* wchar_t 는 I/O 스트림 클래스에서 지원하지만, char16_t, char32_t 는 지원하지 않음. ;;
