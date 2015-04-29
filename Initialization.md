@@ -8,4 +8,11 @@ CircleClass myCircle2(10, 10, 2.5);
 CircleSturct myCircle1 = {10, 10, 2.5}; // myCircle1{10, 10, 2.5};
 CircleClass myCircle2 = {10, 10, 2.5}; // myCircle2{10, 10, 2.5}
 ```
-동일한 초기화 방식
+* 장점
+ * 동일한 초기화 방식
+ * 축소변환 (narrowing) 방지
+   ```
+   // 대입, 함수 호출의 경우
+   int i = 3.14; // 3으로 변환됨.
+   int j = {1.22}; // 컴파일 오류
+   ```
