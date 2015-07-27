@@ -1,1 +1,1 @@
-Welcome to the cpp_study wiki!
+[CppSamples](http://www.cppsamples.com/)
