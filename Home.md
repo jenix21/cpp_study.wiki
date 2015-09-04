@@ -7,3 +7,5 @@
 [SFINAE, enable_if](http://eli.thegreenplace.net/2014/sfinae-and-enable_if/)
 
 [C++ links: atomics, lock free, memory model](https://github.com/MattPD/cpplinks/blob/master/atomics.lockfree.memory_model.md)
+
+[C Programming Substance Guidelines](https://github.com/btrask/stronglink/blob/master/SUBSTANCE.md)
