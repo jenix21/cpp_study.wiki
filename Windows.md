@@ -1,5 +1,3 @@
-
-
 ### 파일 IO
 ```cpp
 HANDLE CreateFile(
@@ -14,4 +12,19 @@ HANDLE CreateFile(
 ```
 
 파일을 닫을 땐 다른 커널 오브젝트 핸들과 동일하게 `CloseHandle()` 호출.
+
+
+
+### 가상 메모리
+
+윈도우는 3가지 종류의 메모리 타입 제공 - 가상 메모리, 힙, 공유 메모리
+
+* 페이지의 상태 - RESERVE, COMMIT, FREE
+
+RESERVE 는 메모리 사용 효율성을 높이기 위함. 실제로 물리 메모리 할당은 없지만, 연속된 공간 확보 가능.
+RESERVE 상태로 만들고 필할때 COMMIT 상태로 변경함.
+
+* 메모리 할당의 기본 단위는 페이지 크기 4K
+
+Allocation Granularity Boundary
 
