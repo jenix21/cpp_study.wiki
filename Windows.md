@@ -28,3 +28,9 @@ RESERVE 상태로 만들고 필할때 COMMIT 상태로 변경함.
 
 Allocation Granularity Boundary
 
+* 참고
+  * [julia - repl.c](https://github.com/JuliaLang/julia/blob/master/ui/repl.c)
+  * [llvm - memory.h](http://llvm.org/docs/doxygen/html/Memory_8h_source.html)
+  * [The Guru's Guide to SQL Server Architecture and Internals](https://books.google.co.kr/books?id=HvD2-aqsDtAC&pg=PA150&lpg=PA150&dq=Allocation+Granularity+Boundary&source=bl&ots=POnH3EjqNe&sig=DrGumvR_egJZP3sBsUL4rneBwEw&hl=ko&sa=X&ved=0CDQQ6AEwAmoVChMIj7jozvWKyAIVQjKICh2V_wim#v=onepage&q=Allocation%20Granularity%20Boundary&f=false)
+  * [Windows via C/C++](https://books.google.co.kr/books?id=r5tCAwAAQBAJ&pg=PT748&lpg=PT748&dq=Allocation+Granularity+Boundary&source=bl&ots=PR1AcgxoK0&sig=fjnLAQiO56l1cqPBrCt0IE8aALI&hl=ko&sa=X&ved=0CE0Q6AEwBmoVChMIj7jozvWKyAIVQjKICh2V_wim#v=onepage&q=Allocation%20Granularity%20Boundary&f=false)
+  * [Windows Internals](https://books.google.co.kr/books?id=WZdCAwAAQBAJ&pg=PT1000&lpg=PT1000&dq=Allocation+Granularity+Boundary&source=bl&ots=niiLIgchtd&sig=7b350_oB5JbGM0DJP9QKS1V86zA&hl=ko&sa=X&ved=0CCsQ6AEwAjgKahUKEwiTsZXN94rIAhUHOogKHR_pCYY#v=onepage&q=Allocation%20Granularity%20Boundary&f=false)
