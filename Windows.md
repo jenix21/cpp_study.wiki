@@ -13,7 +13,10 @@ HANDLE CreateFile(
 
 파일을 닫을 땐 다른 커널 오브젝트 핸들과 동일하게 `CloseHandle()` 호출.
 
-
+## Windows Memory
+* windows 에서는 메모리를 어떻게 다르게 사용하는가
+* 리눅스에서 메모리 관련 데이터를 얻는 방법
+  * xperf 데이터 -> framegraph
 
 ### 가상 메모리
 
