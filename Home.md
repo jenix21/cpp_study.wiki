@@ -1,5 +1,9 @@
 [CppSamples](http://www.cppsamples.com/)
 
+[FTL - The Functional Template Library](https://github.com/beark/ftl/) *
+
+[Higher Order Macros in C++](http://journal.stuffwithstuff.com/2012/01/24/higher-order-macros-in-c/)
+
 [std::shared_ptr's secret constructor](https://www.justsoftwaresolutions.co.uk/cplusplus/shared-ptr-secret-constructor.html)
 
 [RVO V.S. std::move](https://www.ibm.com/developerworks/community/blogs/5894415f-be62-4bc0-81c5-3956e82276f3/entry/RVO_V_S_std_move?lang=en)
