@@ -2,7 +2,7 @@
 
 [FTL - The Functional Template Library](https://github.com/beark/ftl/) *
 
-[Higher Order Macros in C++](http://journal.stuffwithstuff.com/2012/01/24/higher-order-macros-in-c/)
+[Higher Order Macros in C++](http://journal.stuffwithstuff.com/2012/01/24/higher-order-macros-in-c/) *
 
 [std::shared_ptr's secret constructor](https://www.justsoftwaresolutions.co.uk/cplusplus/shared-ptr-secret-constructor.html)
 
