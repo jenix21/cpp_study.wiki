@@ -1,5 +1,9 @@
 [CppSamples](http://www.cppsamples.com/)
 
+[C++ Internals :: STL vector, Part I](http://www.gahcep.com/cpp-internals-stl-vector-part-1/) *
+
+[Writing min function, part 1: The rise of Concepts](http://componentsprogramming.com/writing-min-function-part1/#Ref1) *
+
 [FTL - The Functional Template Library](https://github.com/beark/ftl/) *
 
 [Higher Order Macros in C++](http://journal.stuffwithstuff.com/2012/01/24/higher-order-macros-in-c/) *
