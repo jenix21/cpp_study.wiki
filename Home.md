@@ -22,10 +22,14 @@
 
 [STL Iterator](http://www.bogotobogo.com/cplusplus/stl3_iterators.php) - C++ 정리가 상당히 잘되어 있음.
 
-[The promises and challenges of std::async task-based parallelism in C++11](http://eli.thegreenplace.net/2016/the-promises-and-challenges-of-stdasync-task-based-parallelism-in-c11/)
+[The promises and challenges of std::async task-based parallelism in C++11](http://eli.thegreenplace.net/2016/the-promises-and-challenges-of-stdasync-task-based-parallelism-in-c11/) *
+
+[C++: RAII without exceptions](http://eli.thegreenplace.net/2016/c-raii-without-exceptions/) *
+
+[A Resizable Concurrent Map](http://preshing.com/20160222/a-resizable-concurrent-map/) *
 
 
-기타 stl
+기타 STL
 
 http://www-h.eng.cam.ac.uk/help/tpl/languages/C++/1BComputingOO/
 
